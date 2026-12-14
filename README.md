@@ -39,10 +39,6 @@
 </div>
 
 <div align="center">
-   <img src="https://github-readme-activity-graph.vercel.app/graph?username=teodortk&theme=vue-dark&hide_border=true&point=42b983&line=42b983&bg_color=1A1E22" alt="Activity Graph" width="410" />
-</div>
-
-<div align="center">
    <img src="https://git-pulse-beige.vercel.app/api/top-langs?username=teodortk&theme=vue_dark&layout=compact&langs_count=8" alt="Top Languages Card" />
 </div>
 
